@@ -1,0 +1,26 @@
+{
+  "name": "administrador-consorcios-ph",
+  "version": "2.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node scripts/build-web.mjs",
+    "test": "node scripts/build-web.mjs && node --test tests/*.test.mjs",
+    "package": "python scripts/package.py"
+  },
+  "contributors": [
+    {
+      "name": "Juan Andres Behrend Caceres"
+    },
+    {
+      "name": "Laila Otero"
+    },
+    {
+      "name": "Francisco SanJuan"
+    },
+    {
+      "name": "Mariel Barrameda"
+    }
+  ]
+}
