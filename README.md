@@ -80,3 +80,7 @@ La navegación y los indicadores siguen la descripción del sitio; diseño y có
 La caja es un flujo previsto de gastos y asignaciones de reserva, no un registro de egresos bancarios pagados ni contabilidad de doble partida. La cartera proviene de cargos cerrados y pagos, sin deuda inicial inventada. No hay autenticación, sincronización, auditoría inmutable ni cuentas bancarias reales. La conciliación admite créditos, no débitos o formatos específicos de bancos. Los datos se pueden alterar manualmente en el navegador: esta versión está destinada a demostración y revisión del Hackathon.
 
 Ver `PRUEBAS.md` para resultados y límites de la prueba de navegador.
+
+## Navegación y traducción automática
+
+La interfaz solicita mantenerse en español mediante lang=es, translate=no y la meta google=notranslate. La navegación resuelve el botón más cercano al elemento pulsado, por lo que sigue funcionando si un traductor agrega elementos dentro del texto del botón. Estas marcas no impiden una traducción que el navegador decida forzar. La corrección se comprueba en las pruebas de regresión y se propaga al HTML autónomo y al paquete estático desde la misma fuente.
